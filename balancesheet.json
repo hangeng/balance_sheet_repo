@@ -4,7 +4,7 @@
         {
             "ticker symbol": "DELL",
             "fullname": "Dell Technology",
-            "positions": 3720.27,
+            "positions": 1008.27,
             "share price": 0,
             "currency unit": "USD",
             "category": "Investments in US"
@@ -12,7 +12,7 @@
         {
             "ticker symbol": "401k",
             "fullname": "401k",
-            "positions": 14278,
+            "positions": 50962,
             "share price": 1,
             "currency unit": "USD",
             "category": "Retirement"
@@ -20,7 +20,7 @@
         {
             "ticker symbol": "HSA",
             "fullname": "HSA",
-            "positions": 3875,
+            "positions": 8629,
             "share price": 1,
             "currency unit": "USD",
             "category": "Retirement"
@@ -66,6 +66,14 @@
             "category": "Investments in US"
         },
         {
+            "ticker symbol": "SPCX",
+            "fullname": "Space X",
+            "positions": 90,
+            "share price": 0,
+            "currency unit": "USD",
+            "category": "Investments in US"
+        },
+        {
             "ticker symbol": "MSTR",
             "fullname": "MicroStrategy",
             "positions": 154,
@@ -93,7 +101,7 @@
         {
             "ticker symbol": "513500.SS",
             "fullname": "S&P 500 ETF",
-            "positions": 2767900,
+            "positions": 0,
             "share price": 0,
             "currency unit": "CNY",
             "category": "Investments in US"
@@ -101,7 +109,7 @@
         {
             "ticker symbol": "513100.SS",
             "fullname": "S&P 500 ETF",
-            "positions": 453500,
+            "positions": 0,
             "share price": 0,
             "currency unit": "CNY",
             "category": "Investments in US"
@@ -143,7 +151,7 @@
         {
             "ticker symbol": "KYS",
             "fullname": "Loan to KangYanSong",
-            "positions": 2746738,
+            "positions": 2740738,
             "share price": 1,
             "currency unit": "CNY",
             "category": "Loans Receivables"
@@ -177,7 +185,7 @@
         {
             "ticker symbol": "Cash-CNY-Geng",
             "fullname": "Cash in CNY",
-            "positions": 11000,
+            "positions": 8223379,
             "share price": 1,
             "currency unit": "CNY",
             "category": "Cash in CNY"
@@ -185,7 +193,7 @@
         {
             "ticker symbol": "Cash-USD",
             "fullname": "Cash in USD",
-            "positions": 60230,
+            "positions": 50944,
             "share price": 1,
             "currency unit": "USD",
             "category": "Cash in USD"
