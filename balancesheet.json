@@ -4,7 +4,7 @@
         {
             "ticker symbol": "DELL",
             "fullname": "Dell Technology",
-            "positions": 1008.27,
+            "positions": 740.27,
             "share price": 0,
             "currency unit": "USD",
             "category": "Investments in US"
@@ -193,7 +193,7 @@
         {
             "ticker symbol": "Cash-USD",
             "fullname": "Cash in USD",
-            "positions": 1005356,
+            "positions": 1100854,
             "share price": 1,
             "currency unit": "USD",
             "category": "Cash in USD"
